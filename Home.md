@@ -1,0 +1,1 @@
+Feel free to leave bug reports and feature requests as issues, and don't be discouraged if I close your issue -- check if I've labeled it with `custom-functionality`, as it's just a way to manage problems with or features of the plugin versus custom integration or uses.
